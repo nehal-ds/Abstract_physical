@@ -2,6 +2,6 @@
   "prompt": "A breathtaking, ultra-detailed architectural photo from a National Geographic style perspective. The scene is a colossal, almost infinite archive of interlocking, recursive stone catwalks and spiral staircases that unfold exponentially upward into a misty void, based on complex topology. Dramatic, high-contrast lighting creates long shadows through the foggy air. In the foreground, a single, tiny human explorer with a small backpack stands on a fraying rope bridge, looking exhausted. Kilometers away, almost completely lost in the scale of the architecture, maybe two other solitary figures are barely visible on entirely different levels, profoundly isolated by the vast, hostile, overwhelming volume of empty space surrounding them. The texture of rough ancient stone, sense of impossible depth and hopelessness, heavy cinematic composition, 8k resolution, documentary photography aesthetic.",
   "model": "Gemini Image",
   "concept": "The Curse of Dimensionality",
-  "insight": "In high-dimensional space, data points become profoundly isolated and sparse, surrounded by an overwhelming volume of empty space.",
+  "metaphor": "A colossal, empty archive isolates tiny human figures across vast distances. The overwhelming, exponentially expanding physical space maps directly to the sparse data distribution in high-dimensional vector spaces.",
   "publish_email": true
 }
